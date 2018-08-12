@@ -20,4 +20,11 @@ Include this somewhere in your page:
 
     engine.setWebglContext("#canvas");
     var game = new engine.Game(gl);
-    const shaderProgram = engine.compileShader(vertexShader, fragmentShader);
+
+This tells the engine which canvas element to use, and creates a Game object which will be used later on to store the scene and render it.
+
+## Compiling the default shader
+
+    const shaderProgram = engine.compileShader(engine.defaultVertexShader, engine.defualtFragmentShader);
+
+The shaders define how objects will look. The default shader contains basic texturing and directional lighting. You could also provide your own shader in GLESL, WebGl's shading language.
