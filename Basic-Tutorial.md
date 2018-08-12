@@ -37,7 +37,10 @@ The camera defines the viewpoint from which the scene is rendered. Moving the ca
 
 ## Creating a model
 
-Create the model in a 3D modelling tool such as [blender](https://blender.org/) and export it 
+Create the model in a 3D modelling tool such as [blender](https://blender.org/) and export it to .obj. Add this to your program.
+    OBJ_SRC = `
+    (Copy and paste the content of the .obj file here)
+    `
 
 ## Loading the model
 
@@ -49,4 +52,4 @@ Create the model in a 3D modelling tool such as [blender](https://blender.org/) 
     renderer.setShader(shaderProgram);
     
 
-This creates a new empty Entity, adds it to the scene and attaches a Renderer component to it. 
+This creates a new empty Entity, adds it to the scene and attaches a Renderer component to it. It then sets the model, texture and shader on it.
