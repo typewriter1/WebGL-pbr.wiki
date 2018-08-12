@@ -1,4 +1,4 @@
-# Basic Tutorial
+This tutorial will show how to load and render 3D models in a canvas element.
 ## Setup
 Create an HTML page, with a canvas element. Give it an ID value, for example, canvas:
 
