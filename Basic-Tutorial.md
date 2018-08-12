@@ -28,3 +28,9 @@ This tells the engine which canvas element to use, and creates a Game object whi
     const shaderProgram = engine.compileShader(engine.defaultVertexShader, engine.defualtFragmentShader);
 
 The shaders define how objects will look. The default shader contains basic texturing and directional lighting. You could also provide your own shader in GLESL, WebGl's shading language.
+
+## Creating the camera
+
+    var camera = new Camera(game);
+
+The camera defines the viewpoint from which the scene is rendered. Moving the camera will adjust the view of the scene. Cameras are a type of entity and, like all entities, they take the `game` object as  a parameter.
