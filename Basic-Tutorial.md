@@ -1,4 +1,4 @@
-This tutorial will show how to load and render 3D models in a canvas element.
+This tutorial shows how to load and render 3D models in a canvas element.
 ## Setup
 Create an HTML page, with a canvas element. Give it an ID value, for example, canvas:
 
@@ -34,3 +34,19 @@ The shaders define how objects will look. The default shader contains basic text
     var camera = new Camera(game);
 
 The camera defines the viewpoint from which the scene is rendered. Moving the camera will adjust the view of the scene. Cameras are a type of entity and, like all entities, they take the `game` object as  a parameter.
+
+## Creating a model
+
+Create the model in a 3D modelling tool such as [blender](https://blender.org/) and export it 
+
+## Loading the model
+
+    var model = new Entity(game);
+    game.scene.push(model);
+    var renderer = new Renderer(model);
+    renderer.setModel(engine.loader.model(MODEL_SRC));
+    renderer.setTexture(engine.loader.texture("models/gun.jpg"););
+    renderer.setShader(shaderProgram);
+    
+
+This creates a new empty Entity, adds it to the scene and attaches a Renderer component to it. 
