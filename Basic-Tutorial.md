@@ -39,7 +39,7 @@ The camera defines the viewpoint from which the scene is rendered. Moving the ca
 
 Create the model in a 3D modelling tool such as [blender](https://blender.org/) and export it to .obj. Add this to your program.
 
-    OBJ_SRC = (Copy and paste the content of the .obj file here)
+    MODEL_SRC = (Copy and paste the content of the .obj file here)
 
 ## Loading the model
 
