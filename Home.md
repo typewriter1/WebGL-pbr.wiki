@@ -1,1 +1,1 @@
-Welcome to the WebGL-pbr wiki!
+Welcome to the WebGL_Renderer wiki!
